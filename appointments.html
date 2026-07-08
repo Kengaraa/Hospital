@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | HopeCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p><i class="fas fa-phone-alt"></i> Emergency Line: +254 743 986 398 | <i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">Hope<span>Care</span></div>
+        <nav>
+            <ul class="navmenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="appointments.html" class="active">Appointments</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <div class="banner-text">
+            <h2>Schedule Your Visit</h2>
+            <p>Fill out the medical requisition form below, and our administration team will verify your clinical slot within 24 hours.</p>
+        </div>
+    </section>
+
+    <main class="form-section-wrapper">
+        <div class="appointment-card-container">
+            <div class="form-intro">
+                <h3>Outpatient Booking Interface</h3>
+                <p>Please supply accurate patient credentials to facilitate seamless hospital check-in procedures.</p>
+            </div>
+            
+            <form action="#" method="POST" class="medical-form">
+                <div class="form-row">
+                    <div class="form-input-group">
+                        <label for="pname">Patient Full Name</label>
+                        <input type="text" id="pname" placeholder="e.g., John Doe" required>
+                    </div>
+                    <div class="form-input-group">
+                        <label for="pphone">Phone Number</label>
+                        <input type="tel" id="pphone" placeholder="e.g., 0743986398" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-input-group">
+                        <label for="pemail">Email Address</label>
+                        <input type="email" id="pemail" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-input-group">
+                        <label for="pdate">Preferred Appointment Date</label>
+                        <input type="date" id="pdate" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-input-group">
+                        <label for="dept">Medical Department</label>
+                        <select id="dept" required>
+                            <option value="" disabled selected>Select Department</option>
+                            <option value="cardiology">Cardiology (Heart Care)</option>
+                            <option value="pediatrics">Pediatrics (Child Health)</option>
+                            <option value="neurology">Neurology (Brain & Nervous System)</option>
+                            <option value="emergency">24/7 Emergency Care Center</option>
+                        </select>
+                    </div>
+                    <div class="form-input-group">
+                        <label for="doc">Select Medical Specialist</label>
+                        <select id="doc" required>
+                            <option value="" disabled selected>Select Specialist</option>
+                            <option value="kengara">Dr. John Kengara (Cardiologist)</option>
+                            <option value="smith">Dr. Olivia Smith (Pediatrician)</option>
+                            <option value="kamau">Dr. Felixx Kamau (Neurologist)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-input-group" style="width: 100%;">
+                    <label for="notes">Brief Medical Symptoms / Notes</label>
+                    <textarea id="notes" rows="5" placeholder="Describe your health symptoms or reason for visit..."></textarea>
+                </div>
+
+                <button type="submit" class="booking-submit-btn">Confirm Secure Booking</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 HopeCare Hospital Management System. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
